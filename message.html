@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Заявка на абонемент - Фитнес Клуб</title>
+</head>
+<body>
+    <header>
+        <h1>Подача заявки на абонемент</h1>
+    </header>
+
+    <main>
+        <form id="subscriptionForm">
+            <label for="name">Имя:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="phone">Телефон:</label>
+            <input type="tel" id="phone" name="phone" required>
+
+            <label for="membershipType">Тип абонемента:</label>
+            <select id="membershipType" name="membershipType" required>
+                <option value="">Выберите тип</option>
+                <option value="monthly">Ежемесячный</option>
+                <option value="quarterly">Квартальный</option>
+                <option value="yearly">Годовой</option>
+            </select>
+            <button type="submit">Отправить заявку</button>
+			<li><a href="index.html"></a></li>
+        </form>
+
+        <div id="responseMessage"></div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Фитнес Клуб. Все права защищены.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
